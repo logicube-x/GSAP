@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+}
+#box{
+    height: 300px;
+    width: 300px;
+    background-color: crimson;
+}
+#box1{
+    height: 200px;
+    width: 200px;
+    background-color: crimson;
+}
+#box2{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(14, 254, 238);
+}
+#box3{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(255, 103, 27);
+}
